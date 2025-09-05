@@ -2,8 +2,33 @@
     <title>Exemplo de Media Query com Flexbox</title>
     <style>
 
+        .container-responsivo{
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+    }
 
-    /* Continuar 1ª digitação (Aqui) */
+    .item-responsivo {
+        background-color: blueviolet;
+        padding: 20px;
+        text-align: center;
+        flex: 1; /* Divide igualmente o espaço */
+    }
+    /* Responsividade*/
+    @media screen and (max-widht: 768px){
+        .container-responsivo {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .item-responsivo {
+            width: 100%;
+        }
+        
+    }
+
+
+   
 
 
 
